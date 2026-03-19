@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CECY080110HPLLNLA0
+CECY080110HPLLNLA0
